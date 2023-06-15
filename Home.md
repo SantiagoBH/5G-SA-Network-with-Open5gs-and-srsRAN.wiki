@@ -5,6 +5,7 @@ Reference: [https://docs.srsran.com/projects/4g/en/latest/index.html](https://do
 ## Install
 1. [Preliminaries](https://github.com/SantiagoBH/5G-SA-Network-with-Open5gs-and-srsRAN/wiki/Preliminaries)
 2. [Install srsRAN](https://github.com/SantiagoBH/5G-SA-Network-with-Open5gs-and-srsRAN/wiki/Install-srsRAN)
+3. [Install Open5GS](https://github.com/SantiagoBH/5G-SA-Network-with-Open5gs-and-srsRAN/wiki/Install-Open5GS)
 
 ## Configure srsRAN and Open5GS in a single machine
 1. [Configure gNB and UE](https://github.com/SantiagoBH/5G-SA-Network-with-Open5gs-and-srsRAN/wiki/Configure-gNB-and-UE)
