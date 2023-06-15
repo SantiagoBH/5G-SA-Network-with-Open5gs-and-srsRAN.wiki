@@ -562,3 +562,17 @@ enable = false
 </details>
 
 # Configure gNB
+For the configuration of the simulated gNB, it is necessary to set up the following:
+
+1. PLMN (Public Land Mobile Network):
+
+- MCC (Mobile Country Code): Configure the code for the mobile country.
+- MNC (Mobile Network Code): Configure the code for the specific mobile network within the country.
+
+2. IP address for communication with open5gs:
+
+- Specify the IP address through which the gNB will communicate with open5gs, the core network. This establishes the network interface for communication.
+
+3. Indicate that the connection and communication will be performed through the ZeroMQ controller:
+
+- Specify that the gNB will use the ZeroMQ controller for establishing connection and communication with other network components. This ensures proper message exchange and data transfer.
