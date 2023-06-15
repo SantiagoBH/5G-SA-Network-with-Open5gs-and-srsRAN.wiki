@@ -576,3 +576,38 @@ For the configuration of the simulated gNB, it is necessary to set up the follow
 3. Indicate that the connection and communication will be performed through the ZeroMQ controller:
 
 - Specify that the gNB will use the ZeroMQ controller for establishing connection and communication with other network components. This ensures proper message exchange and data transfer.
+
+```python
+sudo su  # Entrar en modo superusuario.
+cd       # Ir a la carpeta raíz.
+cd /root/.config/srsran/  # Entrar a los archivos de srsran.
+nano enb.conf              # Editar archivo gNB.conf.
+```
+
+First, the PLMN and the IP address for communication with the core network need to be configured. This involves configuring the enb, which refers to the base radio management that provides connectivity between the UE and the mobile network. If you want to modify the bandwidth, you need to modify the n_prb parameter.
+```python
+[...]
+[enb]
+enb_id = 0x19B
+mcc = 460
+mnc = 00
+mme_addr = 127.0.0.2
+gtp_bind_addr = 127.0.1.1
+s1c_bind_addr = 127.0.1.1
+s1c_bind_port = 0
+n_prb = 50
+[...]
+```
+
+Afterwards, communication needs to be enabled through the ZMQ software to ensure the connection between the simulated eNB and the UE. This is done in the rf section of the configuration.
+```python
+[...]
+[rf]
+rx_gain = 40
+tx_gain = 80
+
+# Example for ZMQ-based operation with TCP transport for I/Q samples
+device_name = zmq
+device_args = fail_on_disconnect = true,tx_port=tcp://*:2000,rx_port=tcp://localhost:2001,id=enb,base_srate=11.52e6
+[...]
+```
