@@ -10,3 +10,4 @@ Reference: [https://docs.srsran.com/projects/4g/en/latest/index.html](https://do
 ## Configure srsRAN and Open5GS in a single machine
 1. [Configure gNB and UE](https://github.com/SantiagoBH/5G-SA-Network-with-Open5gs-and-srsRAN/wiki/Configure-gNB-and-UE)
 2. [Configure Open5GS](https://github.com/SantiagoBH/5G-SA-Network-with-Open5gs-and-srsRAN/wiki/Configure-Open5GS)
+3. [Start srsRAN and Open5GS](https://github.com/SantiagoBH/5G-SA-Network-with-Open5gs-and-srsRAN/wiki/Start-srsRAN-and-Open5GS)
