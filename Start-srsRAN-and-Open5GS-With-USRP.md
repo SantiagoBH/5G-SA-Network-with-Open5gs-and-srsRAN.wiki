@@ -6,6 +6,8 @@ cd srsRAN/build      # Entrar en la carpeta build.
 ./srsenb/src/srsenb  # Iniciar el gNB.
 ```
 
+Once the gNB is started, it is necessary to configure the APN (Access Point Name) on the mobile device, using the same APN configured in the UDM (Unified Data Management). Additionally, the MCC (Mobile Country Code) and MNC (Mobile Network Code) values of the SIM card should be set to the same values configured in the enb.conf file.
+
 To perform a controlled ping, you need to execute the following commands, where:
 
 - -c represents the destination IP address you want to ping.
