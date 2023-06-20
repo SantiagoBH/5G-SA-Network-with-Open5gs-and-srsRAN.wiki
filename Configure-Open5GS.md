@@ -482,20 +482,20 @@ amf:
         port: 9090
     guami:
       - plmn_id:
-          mcc: 901
-          mnc: 70
+          mcc: 460
+          mnc: 00
         amf_id:
           region: 2
           set: 1
     tai:
       - plmn_id:
-          mcc: 901
-          mnc: 70
+          mcc: 460
+          mnc: 00
         tac: 7
     plmn_support:
       - plmn_id:
-          mcc: 901
-          mnc: 70
+          mcc: 460
+          mnc: 00
         s_nssai:
           - sst: 1
     security:
