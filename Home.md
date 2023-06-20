@@ -13,3 +13,5 @@ Reference: [https://docs.srsran.com/projects/4g/en/latest/index.html](https://do
 3. [Start srsRAN and Open5GS](https://github.com/SantiagoBH/5G-SA-Network-with-Open5gs-and-srsRAN/wiki/Start-srsRAN-and-Open5GS)
 
 ## Configure srsRAN and Open5GS with USRP
+1. [Configure gNB](https://github.com/SantiagoBH/5G-SA-Network-with-Open5gs-and-srsRAN/wiki/Configure-gNB)
+ 
