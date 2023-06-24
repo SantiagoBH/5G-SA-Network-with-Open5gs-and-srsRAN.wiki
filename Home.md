@@ -18,4 +18,5 @@ Reference: [https://docs.srsran.com/projects/4g/en/latest/index.html](https://do
 3. [Start srsRAN and Open5GS With USRP](https://github.com/SantiagoBH/5G-SA-Network-with-Open5gs-and-srsRAN/wiki/Start-srsRAN-and-Open5GS-With-USRP)
 
 ## Configure srsRAN and Open5GS in different machines
- 
+1. [Configure gNB and UE in different machines](https://github.com/SantiagoBH/5G-SA-Network-with-Open5gs-and-srsRAN/wiki/Configure-gNB-and-UE-in-different-machines)
+2. 
